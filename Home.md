@@ -2,12 +2,17 @@ Welcome to the Teaching-HEIGVD-AMT-2019-Project-Two wiki!
 
 Quelques Credentials pour faciliter les tests
 
-crescence.yimnaingkamdem@heig-vd.ch, mdp : 1234, role: admin  </br>
-francine.youndzokengne@heig-vd.ch, mdp : 5678, role:  admin  </br>
-olivier.lietchi@heig-vd.ch, mdp : abcd, role: normalUser  </br>
-francine.youndzokengne@heig-vd.ch, mdp : Paulo2019, role:  admin  </br>
-paulo@heig-vd.ch, mdp : 1234, role: normalUser  </br>
-cbreewood@heig-vd.ch, mdp : clovis2020, role:  normalUser  </br>
+crescence.yimnaingkamdem@heig-vd.ch, mdp : 1234, role: admin 
+
+francine.youndzokengne@heig-vd.ch, mdp : 5678, role:  admin  
+
+olivier.lietchi@heig-vd.ch, mdp : abcd, role: normalUser  
+
+francine.youndzokengne@heig-vd.ch, mdp : Paulo2019, role:  admin  
+
+paulo@heig-vd.ch, mdp : 1234, role: normalUser  
+
+cbreewood@heig-vd.ch, mdp : clovis2020, role:  normalUser  
 
 
 Nous avons utilisé deux bases de données pour ce projet mais avons fait un diagramme pour les deux.
