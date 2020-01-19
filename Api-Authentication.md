@@ -15,7 +15,6 @@ Authentification est une application RESTful qui permet de gérer des comptes ut
  
 la base de données(db_authentication) tourne dans un conteneur accessible via 192.168.99.100:3307 et contient juste une seule table `user_entity`. Nous avons choisi d'implementer le rôle directement dans cette classe car cela nous facilite la gestion des autorisations et droits d'accès.
 les premières insertions se font via le fichier `data Tuf8`.  il est parsé et exécuté au lancement de l'application. Ainsi une fois le login fait et le token acquis on peut directement tester la pagination. 
-l'api est accessible via http://192.168.99.100:8080/authentication/swagger-ui.html#/
  
  
 ### fonctionnalités 
