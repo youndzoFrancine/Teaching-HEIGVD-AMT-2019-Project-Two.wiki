@@ -2,13 +2,13 @@ Welcome to the Teaching-HEIGVD-AMT-2019-Project-Two wiki!
 
 Quelques Credentials pour faciliter les tests
 
-| pswrd         | Email                               | role               |
-|-----------------------------------------------------|--------------------|
-| 1234          | crescence.yimnaingkamdem@heig-vd.ch | admin              |
-| 5678          | francine.youndzokengne@heig-vd.ch   | admin              |
-| abcd          | olivier.lietchi@heig-vd.ch          | admin              |
-| Paulo2019     | paulo@heig-vd.ch                    | normalUser         |
-| clovis2020    | cbreewood@heig-vd.ch                | normalUser         |
+| pswrd         | Email                               | role               |</br>
+|-----------------------------------------------------|--------------------|</br>
+| 1234          | crescence.yimnaingkamdem@heig-vd.ch | admin              |</br>
+| 5678          | francine.youndzokengne@heig-vd.ch   | admin              |</br>
+| abcd          | olivier.lietchi@heig-vd.ch          | admin              |</br>
+| Paulo2019     | paulo@heig-vd.ch                    | normalUser         |</br>
+| clovis2020    | cbreewood@heig-vd.ch                | normalUser         |</br>
 
 Nous avons utilisé deux bases de données pour ce projet mais avons fait un diagramme pour les deux.
 
