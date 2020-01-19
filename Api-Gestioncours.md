@@ -26,7 +26,6 @@ Seuls un utilisateur avec le role admin peut créer, supprimer et mettre à jour
 
 Tous les utilisateurs peuvent s'inscrire(createEnrollment) ou se desincrire(deleteEnrollment) à un cours. Un utilisateur ne peut pas s'inscire à un cours auquel il est deja inscrit ou se desinscrire à un cours auquel il n'est pas inscrire. Tous les utilisateurs peuvent faire un getEnrollment pour un admin il renvoit la liste compléte de tous les cours suivis par des utilisteur. Pour un (normalUser) il affiche la liste des cours suivis par l'utilisateur. Mettre à jour un Enrollment ne fait pas sens dans la mesure ou, cette table a pour clés primaire l'id du sujet et l'email de l'utilisateur. Si un sujet ou un utilisateur est mis à jour le tuple enrollment sera automatiquement mis à jour aussi.
 
-Mets à disposition une méthode 
 
 
 
